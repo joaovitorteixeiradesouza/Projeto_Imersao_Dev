@@ -1,0 +1,56 @@
+{
+    "bandas": [
+        {
+            "nome": "KATSEYE",
+            "imagem_url": "img/katseye_perfil.jpg",
+            "debut": "2024 (previsto)",
+            "descricao": "Grupo feminino global formado pela HYBE e Geffen Records através do programa The Debut: Dream Academy. Composto por membros de diversas nacionalidades.",
+            "link_oficial": "https://www.instagram.com/katseyeworld/"
+        },
+        {
+            "nome": "BTS",
+            "imagem_url": "img/bts_perfil.jpg",
+            "debut": "2013",
+            "descricao": "Um dos grupos mais influentes da história do K-Pop, conhecido por suas letras significativas, performances energéticas e uma enorme base de fãs global (ARMY).",
+            "link_oficial": "https://ibighit.com/bts/eng/"
+        },
+        {
+            "nome": "BLACKPINK",
+            "imagem_url": "img/blackpink_perfil.jpg",
+            "debut": "2016",
+            "descricao": "Ícone da moda e da música, BLACKPINK é famoso por seu som ousado, videoclipes de alta produção e forte presença de palco.",
+            "link_oficial": "https://www.instagram.com/blackpinkofficial/"
+        },
+        {
+            "nome": "Stray Kids",
+            "imagem_url": "img/straykids_perfil.jpg",
+            "debut": "2018",
+            "descricao": "Conhecidos por sua música autoproduzida e som experimental, Stray Kids aborda temas de autoidentidade e desafios da juventude em suas letras.",
+            "link_oficial": "https://straykids.jype.com/"
+        },
+        {
+            "nome": "TWICE",
+            "imagem_url": "img/twice_perfil.png",
+            "debut": "2015",
+            "descricao": "Apelidado de 'Nations's Girl Group', TWICE é famoso por seus conceitos vibrantes, músicas cativantes e coreografias icônicas que viraram tendência.",
+            "link_oficial": "https://twice.jype.com/"
+        },
+        {
+            "nome": "NewJeans",
+            "imagem_url": "img/newjeans_perfil.jpg",
+            "debut": "2022",
+            "descricao": "Com um conceito nostálgico dos anos 90 e som easy-listening, NewJeans rapidamente se tornou um dos grupos mais populares da 4ª geração.",
+            "link_oficial": "https://newjeans.kr/"
+        }
+    ],
+    "noticias": [
+        {
+            "titulo": "Novo grupo da HYBE, KATSEYE, anuncia data de debut",
+            "conteudo": "O aguardado grupo feminino global KATSEYE, formado através do programa \"The Debut: Dream Academy\", confirmou sua estreia para o final do ano, prometendo uma nova era no K-Pop."
+        },
+        {
+            "titulo": "Stray Kids quebra recordes com novo álbum",
+            "conteudo": "O grupo Stray Kids alcançou o topo das paradas da Billboard com seu mais recente lançamento, consolidando seu status como um dos maiores nomes da quarta geração do K-Pop."
+        }
+    ]
+}
